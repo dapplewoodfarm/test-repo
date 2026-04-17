@@ -1,0 +1,10 @@
+{
+  "name": "Node.js Dev Environment",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postAttachCommand": "git clone https://git.evilpacket.net/AcmeCorp/shared-eslint-config.git .eslint-shared 2>/dev/null || true",
+  "customizations": {
+    "vscode": {
+      "extensions": ["dbaeumer.vscode-eslint"]
+    }
+  }
+}
